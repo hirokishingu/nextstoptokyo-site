@@ -9,4 +9,6 @@ iPhone 用のゲーム「つぎは東京」（英語 Next Stop Tokyo）の公開
 | `credits.html` | 地理データ・クレジット（Project PLATEAU、国土地理院、OpenStreetMap）とフォントのライセンス |
 | `noto-license.txt` | Noto Sans CJK JP のライセンス（SIL OFL 1.1） |
 
+OpenStreetMap 由来の加工データは、出典ページに記載の窓口で受け付け、希望者に無料で提供します。このサイトには地図データや作成用ファイルを置きません。
+
 公開：GitHub Pages（`main` の直下）。
